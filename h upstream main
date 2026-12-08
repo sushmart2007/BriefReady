@@ -1,0 +1,12 @@
+*   [33md8d0bf7[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m Merge upstream/main into frontend main
+[31m|[m[32m\[m  
+[31m|[m * [33m229a2e7[m[33m ([m[1;31mupstream/main[m[33m, [m[1;31mupstream/HEAD[m[33m)[m Complete Phase 2 Task 2.3: CORS integration
+[31m|[m * [33m44820b7[m Complete Phase 2 Task 2.3: CORS integration
+* [32m|[m [33m62270cd[m[33m ([m[1;31morigin/main[m[33m)[m feat(frontend): build application shell
+* [32m|[m [33m8f8b5e5[m chore(frontend): organize project structure
+* [32m|[m [33m086765d[m feat(frontend): setup shadcn ui
+* [32m|[m [33mdd7152e[m feat(frontend): configure Tailwind CSS
+* [32m|[m [33m0581399[m feat(frontend): initialize React Vite TypeScript app
+[32m|[m[32m/[m  
+* [33m7acb83f[m Complete Phase 2 Task 2.3: CORS integration
+* [33mc4a6aae[m Initial commit
